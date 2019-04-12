@@ -1,3 +1,3 @@
 Instructions on how to create your iStar model are available [here](http://www.cin.ufpe.br/~jhcp/pistar). After creating the model, you can export it by clicking the Save Model button at the top of the screen, see figure below.
 
-![iStar Model export](https://raw.githubusercontent.com/hbcesar/GORE-Conversion-Tool/master/images/tutorials/piStarExport.PNG?token=AHWQ0CdJuiY3Lib0VeqZ3grfRV2AvrIDks5cthFjwA%3D%3D)
+![iStar Model export](https://raw.githubusercontent.com/nemo-ufes/gorotool/master/images/tutorials/piStarExport.PNG)
