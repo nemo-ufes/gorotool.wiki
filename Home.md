@@ -14,5 +14,5 @@ Currently, the GCT tool converts models from iStar models created in the [piStar
 
 ***
 
-GCT uses the GORO Ontology to perform transformations between models. See our project's [home page](https://nemo.inf.ufes.br/projects/rose/) for more details.
+GCT uses the GORO Ontology to perform transformations between models.
 
