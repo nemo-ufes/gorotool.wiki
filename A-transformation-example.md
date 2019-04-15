@@ -12,7 +12,7 @@ At the end of the model creation, it was exported and can be viewed at [this add
 
 The XMI file has been loaded into the Objectiver and rearranged. The converted model is shown in the image below. The converted file is available at [this address](https://github.com/nemo-ufes/gorotool/blob/master/models/kaos_converted.xmi).
 
-![KAOS Model](https://raw.githubusercontent.com/nemo-ufes/gorotool/master/images/KAOSModel_wbg.PNG)
+[![KAOS Model](https://raw.githubusercontent.com/nemo-ufes/gorotool/master/images/KAOSModel_wbg.PNG)](https://raw.githubusercontent.com/nemo-ufes/gorotool/master/images/KAOSModel_wbg.PNG)
 
 
 More specific instructions on how to perform the steps mentioned on this page are available on this Wiki:
