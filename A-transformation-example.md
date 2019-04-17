@@ -1,6 +1,6 @@
 In this transformation example, we use the model available in the [article **iStar 2.0 Language Guide**](https://arxiv.org/pdf/1605.07767.pdf).
 
-Initially, the model was recreated in the piStar tool and is shown in the figure below. Some adaptations were performed in order to adequate the model to GORO, such as not allowing a goal to be refined at the same time in goal and task. These adaptations are marked in yellow.
+Initially, the model was recreated in the piStar tool and is shown in the figure below.
 
 [![iStar Model](https://raw.githubusercontent.com/nemo-ufes/gorotool/master/images/iStarModel.PNG)](https://raw.githubusercontent.com/nemo-ufes/gorotool/master/images/iStarModel.PNG)
 
