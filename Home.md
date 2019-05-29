@@ -1,5 +1,7 @@
 Welcome to the GCT wiki!
 
+![GCT](https://raw.githubusercontent.com/nemo-ufes/gorotool/master/images/logo.png)
+
 ##  Try GCT:
 Read the following pages for instructions on how to obtain the code and execute the models transformation.
 * [How to download and run GCT](https://github.com/nemo-ufes/gorotool/wiki/How-to-download-and-run-GCT)
